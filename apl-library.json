@@ -1,0 +1,20 @@
+{
+  "name": "googlenewsdecoder",
+  "package": "googlenewsdecoder",
+  "version": "1.0.0",
+  "title": "مكتبة googlenewsdecoder — مكتبة googlenewsdecoder للغة APL للغة APL",
+  "description": "مكتبة googlenewsdecoder للغة APL. كلمات عربية للغة APL تلف حزمة googlenewsdecoder.",
+  "entry": "googlenewsdecoder_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "googlenewsdecoder"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "googlenewsdecoder"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-googlenewsdecoder"
+}
